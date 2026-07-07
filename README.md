@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Victory%20Hand%20Medium-Light%20Skin%20Tone.png" width="28" height="28" /> My name is Patcharalak Tulyakul, but I go by Pat.
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Student%20Light%20Skin%20Tone.png" width="28" height="28" /> Computer Science student @ USF. Instructional Intern @ Herzing University
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Student%20Light%20Skin%20Tone.png" width="28" height="28" /> Computer Science student @ University of South Florida. Instructional Design Intern @ Herzing University
 
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Camera%20with%20Flash.png"  width="28" height="28" /> Leadership activities: Marketing Chair @ SASE, Social Media Manager @ WiCSE
   
