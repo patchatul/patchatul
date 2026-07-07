@@ -2,11 +2,11 @@
 
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Victory%20Hand%20Medium-Light%20Skin%20Tone.png" width="28" height="28" /> My name is Patcharalak Tulyakul, but I go by Pat.
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Student%20Light%20Skin%20Tone.png" width="28" height="28" /> Computer Science student at USF.
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Student%20Light%20Skin%20Tone.png" width="28" height="28" /> Computer Science student @ USF. Instructional Intern @ Herzing University
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Camera%20with%20Flash.png"  width="28" height="28" /> Leadership activities: Marketing Chair @SASE, Social Media @WiCSE
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Camera%20with%20Flash.png"  width="28" height="28" /> Leadership activities: Marketing Chair @ SASE, Social Media Manager @ WiCSE
   
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Teacup%20Without%20Handle.png" width="28" height="28" /> Web development, AI/ML, UX/UI design
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Teacup%20Without%20Handle.png" width="28" height="28" /> Web development, AI/ML, UX/UI design, ESL teaching
 
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Party%20Popper.png" width="28" height="28" /> Feel free to connect with me: <a href="https://www.linkedin.com/in/patcharalak-tulyakul/" target="blank"><img align="center" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" alt="https://www.linkedin.com/in/patcharalak-tulyakul/"/></a>
 
