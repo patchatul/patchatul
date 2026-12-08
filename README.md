@@ -1,10 +1,10 @@
 <h1 align="center"><a href="https://patcharalak-tulyakul.vercel.app/"><img src="https://avatars.githubusercontent.com/u/153275431?s=400&u=e43d54d0594125dde04813937132975306503c46&v=4" height="28" width="28"/> Hi there, I'm Pat <img src="https://avatars.githubusercontent.com/u/153275431?s=400&u=e43d54d0594125dde04813937132975306503c46&v=4" height="28" width="28"/></a></h1>
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Victory%20Hand%20Medium-Light%20Skin%20Tone.png" width="28" height="28" /> My name is Patcharalak Tulyakul, but I go by Pat.
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Victory%20Hand%20Medium-Light%20Skin%20Tone.png" width="28" height="28" /> My name is Patcharalak Tulyakul.
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Student%20Light%20Skin%20Tone.png" width="28" height="28" /> Computer Science student @ University of South Florida. Instructional Design Intern @ Herzing University
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Student%20Light%20Skin%20Tone.png" width="28" height="28" /> Computer Science student @ University of South Florida. Incoming Software Engineering Intern & Software Engineering Labs Graduate @ ReliaQuest, Prev Instructional Design Intern @ Herzing University 
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Camera%20with%20Flash.png"  width="28" height="28" /> Leadership activities: Marketing Chair @ SASE, Social Media Manager @ WiCSE
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Camera%20with%20Flash.png"  width="28" height="28" /> Leadership activities: Marketing Chair & Code for Community Project Lead @ SASE
   
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Teacup%20Without%20Handle.png" width="28" height="28" /> Web development, AI/ML, UX/UI design, ESL teaching
 
